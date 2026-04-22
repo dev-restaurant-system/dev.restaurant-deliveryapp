@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Your existing, correctly defined colors -->
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="brand_purple_500">#6200EE</color>
+    <color name="brand_purple_700">#3700B3</color>
+    <color name="brand_teal_200">#03DAC6</color>
+    <color name="neutral_grey">#BDBDBD</color>
+
+    <!-- Colors for the Splash Screen Gradient -->
+    <color name="splash_gradient_start">#A8E6CF</color>
+    <color name="splash_gradient_end">#D4F0C2</color>
+
+    <color name="light_green_200">#A8E6CF</color>
+    <color name="offline_order_background">#FFF9C4</color> <!-- A light yellow color -->
+
+
+</resources>
